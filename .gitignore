@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Fichiers d'état ou de sortie générés (à adapter selon ce que tu veux versionner)
+etat_forge.json
+main.py

@@ -1,0 +1,8 @@
+{
+  "version": 18,
+  "score": 184.4,
+  "taux_apprentissage": 0.1802,
+  "temperature": 0.452,
+  "seuil_ennui": 3,
+  "max_hypotheses": 4096
+}
